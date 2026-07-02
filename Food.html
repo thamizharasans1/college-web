@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="Food.css">
+</head>
+<body>
+    
+    <div class="Food">
+        <h2>Food Section</h2>
+        <p>This section is inside a Food div.</p>
+        <p>Here you can find various food items and a form to submit your details.</p>
+
+    </div>
+    <ul>
+        
+    </ul>
+    <ul>
+    <button>Order Now</button>
+    <li class="menu-card">Menu item</li>
+    <li class="menu-card">burger</li>
+        <li class="menu-card">Pizza</li>
+        <li class="menu-card">sandwich</li>
+        <li class="menu-card">Fries</li>
+        <li class="menu-card">juice</li>
+        <img src="burger.jpg" alt="burger" width="200" height="150">
+        <img src="pizza.jpg" alt="Pizza" width="200" height="150">
+        <img src="sandwich.jpg" alt="sandwich" width="200" height="150">
+        <img src="fries.jpg" alt="Fries" width="200" height="150">  
+
+        <button>Price</button>
+        <li>burger- $120</li>
+        <li>Pizza- $250</li>
+        <li>sandwich- $90</li>
+        <li>Fries- $80</li>
+        <li>juice- $60</li>
+    
+    </ul>
+    <total>total price</total>
+    <ul>
+    <button>Click Me</button>
+    <form action="submit.php" method="post">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required><br><br>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required><br><br>
+        <label for =mobile>Mobile:</label>
+        <input type="tel" id="mobile" name="mobile" required><br><br>
+        <label for =address>Address:</label>
+        <input type="text" id="address" name="address" required><br><br>
+
+       
+        <button onclick="displayMessage()">Submit</button>
+        
+        
+    </form>
+
+</body>
+</html>

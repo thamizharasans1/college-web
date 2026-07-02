@@ -1,0 +1,104 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Body */
+body {
+    background: #f4f6f9;
+}
+
+/* Header */
+header {
+    background: #1877f2;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/*Order Section*/
+.order-section {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+/*Menu item*/
+.menu-card {
+    background: rgb(12, 232, 8);
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+} 
+/*layout*/
+.layout {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}       
+/*button effect*/
+button:hover {  
+    background: #145dbf;
+    transform: scale(1.05);
+}   
+/*price button*/
+button[price] {
+    background: #f5a623;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+/*price button hover effect*/
+button[price]:hover {
+    background: #d48806;
+    transform: scale(1.05);
+}  
+/*checkbox*/
+input[type="checkbox"] {
+    margin-right: 10px;
+    transform: scale(1.2);
+} 
+/*quantity input*/
+input[type="number"] {
+    width: 60px;
+    padding: 5px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+}     
+/* Form */
+form {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(231, 141, 141, 0.1);
+}
+
+/* Footer */
+footer {
+    background: #242526;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+/* Buttons */
+button {    
+    background: #1877f2;
+    color: rgb(220, 235, 7);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+} 
+
+      
